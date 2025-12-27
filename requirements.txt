@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-core
+pypdf
+pymupdf
+sentence-transformers
+tqdm
+chromadb
+faiss-cpu
+langchain-text-splitters
+langchain-groq
+dotenv
